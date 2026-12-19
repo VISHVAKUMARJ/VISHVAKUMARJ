@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=170&section=header&text=Vishvakumar%20J&fontSize=42&fontColor=F8FAFC&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descSize=18&descColor=94A3B8&descAlignY=62" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,60:134E4A,100:0F766E&height=190&section=header&text=Vishvakumar%20J&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descSize=18&descColor=99F6E4&descAlignY=60" width="100%"/>
 
 <p align="center">
   Spring Boot &nbsp;·&nbsp; Microservices &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; Kubernetes &nbsp;·&nbsp; React
@@ -6,10 +6,12 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vishvakumar-j"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:vishvakumarj@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Chennai,_India-1E293B?style=flat-square&logo=googlemaps&logoColor=white"/>
+  <a href="mailto:vishvakumarj@gmail.com"><img src="https://img.shields.io/badge/Email-B45309?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Chennai,_India-134E4A?style=flat-square&logo=googlemaps&logoColor=white"/>
   <img src="https://img.shields.io/badge/Open_to_work-0F766E?style=flat-square"/>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:B45309&height=2" width="100%"/>
 
 ## About
 
@@ -19,11 +21,11 @@ Java engineer with 3.5+ years at HCLTech, building enterprise applications end t
 
 | | |
 |---|---|
-| **Backend** | <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-1E293B?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Hibernate-1E293B?style=flat-square&logo=hibernate&logoColor=white"/> |
-| **Messaging** | <img src="https://img.shields.io/badge/Apache_Kafka-1E293B?style=flat-square&logo=apachekafka&logoColor=white"/> |
-| **Frontend** | <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=white"/> |
-| **Databases** | <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=white"/> |
-| **DevOps** | <img src="https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-1E293B?style=flat-square&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Jenkins-1E293B?style=flat-square&logo=jenkins&logoColor=white"/> <img src="https://img.shields.io/badge/Argo_CD-1E293B?style=flat-square&logo=argo&logoColor=white"/> |
+| **Backend** | <img src="https://img.shields.io/badge/Java-0F766E?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-0F766E?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Hibernate-0F766E?style=flat-square&logo=hibernate&logoColor=white"/> |
+| **Messaging** | <img src="https://img.shields.io/badge/Apache_Kafka-B45309?style=flat-square&logo=apachekafka&logoColor=white"/> |
+| **Frontend** | <img src="https://img.shields.io/badge/React-1D4ED8?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-1D4ED8?style=flat-square&logo=javascript&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind_CSS-1D4ED8?style=flat-square&logo=tailwindcss&logoColor=white"/> |
+| **Databases** | <img src="https://img.shields.io/badge/PostgreSQL-6D28D9?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-6D28D9?style=flat-square&logo=mysql&logoColor=white"/> |
+| **DevOps** | <img src="https://img.shields.io/badge/Docker-0E7490?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-0E7490?style=flat-square&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Jenkins-0E7490?style=flat-square&logo=jenkins&logoColor=white"/> <img src="https://img.shields.io/badge/Argo_CD-0E7490?style=flat-square&logo=argo&logoColor=white"/> |
 
 ## Featured Projects
 
@@ -55,4 +57,6 @@ Java engineer with 3.5+ years at HCLTech, building enterprise applications end t
 
 Open to Java full stack and backend roles. Reach me on [LinkedIn](https://www.linkedin.com/in/vishvakumar-j) or at vishvakumarj@gmail.com.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=60&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:B45309&height=2" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,60:134E4A,100:0F766E&height=90&section=footer" width="100%"/>
