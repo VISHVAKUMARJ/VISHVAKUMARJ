@@ -1,92 +1,62 @@
-# 👋 Hi, I'm Vishvakumar J
+<h1 align="center">Hi, I'm Vishvakumar J 👋</h1>
+<p align="center"><b>Java Full Stack Developer</b> · Spring Boot · Microservices · Kafka · React.js</p>
+<p align="center">
+  <a href="mailto:vishvakumarj@gmail.com"><img src="https://img.shields.io/badge/Email-vishvakumarj@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Chennai-India-blue?style=flat&logo=googlemaps&logoColor=white"/>
+</p>
 
-### 🤖 Aspiring AI & ML Engineer | Java · Python · NLP · Systems Programming
+I'm a Java engineer with **3.5+ years at HCLTech** building enterprise applications end to end: event-driven microservices, REST APIs, and cloud-native delivery. I also build full-stack apps with React and use AI tools to ship faster.
 
-I'm a backend engineer transitioning into AI & ML Engineering, with 3 years of production experience in Java and Spring Boot — and hands-on work in NLP pipelines, text classification, and REST API-based ML deployment.
+## 🛠️ Tech Stack
 
----
-
-## ⚙️ Technical Skills
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat&logo=argo&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 
 | Area | Skills |
 |---|---|
-| **Languages** | Java (Proficient), Python, C++, JavaScript, SQL |
-| **AI / ML** | NLP, Text Classification, NER, scikit-learn, NLTK, HuggingFace (Basics) |
-| **Backend** | Spring Boot, Microservices, REST APIs, Hibernate/JPA |
-| **Systems** | C++ Pointers, Memory Management, Performance Optimization |
-| **Databases** | MySQL, Spring Data JPA |
-| **Dev Tools** | Git/GitHub, Maven, Docker (Exposure), Postman, VS Code |
-| **OS** | Linux (Ubuntu), Windows |
-| **Math** | Linear Algebra, Calculus, Probability & Statistics |
+| **Backend** | Spring Boot, Spring MVC, Spring Data JPA, Spring Security, FeignClient, REST APIs |
+| **Messaging** | Apache Kafka (3-broker clusters, Dead Letter Queues), event-driven design |
+| **Frontend** | React.js, HTML, CSS, Tailwind CSS |
+| **DevOps** | Docker, Kubernetes, Jenkins, Argo CD, CI/CD, Maven, Git |
+| **Testing** | JUnit, Mockito, Postman |
+| **AI and automation** | AI-assisted development, Generative AI fundamentals, n8n workflows |
 
----
+## 🚀 Featured Projects
 
-## 🚀 Projects
-
-### 🔍 AI Resume Screener using NLP *(Coming Soon)*
-An end-to-end NLP pipeline that parses resumes, extracts skills using tokenization & NER, and matches candidates to job descriptions.
-
-**Tech Stack:** Python · scikit-learn · NLTK · HuggingFace · Spring Boot · REST API · MySQL
-
----
-
-### 💬 Sentiment Analysis API *(Coming Soon)*
-A text sentiment classification model (Positive / Negative / Neutral) served as a REST API, integrated with a Java Spring Boot backend.
-
-**Tech Stack:** Python · scikit-learn · NLTK · Flask · Spring Boot · REST API
-
----
-
-### 📦 ShipCRM — Logistics CRM Platform
-Full-featured CRM backend for logistics businesses with configurable workflow modules.
-
-**Tech Stack:** Java 17 · Spring Boot · REST APIs · React.js · MySQL  
-🔗 [View Repository](https://github.com/VISHVAKUMARJ/LibraryManagmentsystem)
-
----
-
-### 🏛️ Library Management System
-Backend system to manage books, users, and borrow transactions with full CRUD APIs.
-
-**Tech Stack:** Java · Spring Boot · MySQL · JPA  
-🔗 [View Repository](https://github.com/VISHVAKUMARJ/LibraryManagmentsystem)
-
----
+| Project | What it does | Stack |
+|---|---|---|
+| [**Smart Waste and Recycling Tracker**](https://github.com/VISHVAKUMARJ/smart-waste) | Households log daily waste and get recycling tips. Admin dashboard flags high-waste zones, with a community leaderboard and JWT role-based security. | Spring Boot 3, React (Vite), PostgreSQL, Tailwind, Recharts, Docker |
+| [**Zerops Copilot**](https://github.com/VISHVAKUMARJ/zerops-copilot) | AI deployment assistant that analyzes deployment failures and recommends fixes. | TypeScript, AI, Zerops |
+| [**Employee Management Microservices**](https://github.com/VISHVAKUMARJ/employee-management-microservices) | Microservices-based employee management system. | Java, Spring Boot |
+| [**Mail Automation with n8n**](https://github.com/VISHVAKUMARJ/mail-n8n-automation) | Workflow that triggers, processes and routes automated emails. | n8n, API integration |
+| **ShipCRM** | Logistics CRM backend with a React frontend (Controller, Service, Repository layers). | Java 17, Spring Boot, MySQL, React |
 
 ## 💼 Experience
 
-**Software Engineer — HCL Technologies, Chennai**
-*Feb 2023 – Mar 2026*
+**Software Engineer, HCLTech** (Feb 2024 – Present)
+- Built an alert service and a Kafka-based microservice platform (producers, consumers, Dead Letter Queue) for SNMP alert monitoring.
+- Deployed containerized services on Kubernetes with Jenkins CI and Argo CD delivery.
+- Built REST APIs for an enterprise e-commerce platform (product search, cart, invoicing) and led production root-cause analysis.
 
-- Built production microservices using Java 17 & Spring Boot
-- Designed RESTful APIs for distributed service communication
-- Implemented performance optimizations reducing DB response time
-- Mentored 2 junior developers across Agile sprint cycles
+## 🎓 Education and Certifications
 
----
+- B.Tech, Electronics and Communication Engineering, Pondicherry Engineering College (2018 – 2022)
+- Generative AI Fundamentals · HackerRank Java (Basic)
+- 90+ DSA problems solved on LeetCode and HackerRank
 
-## 🎓 Education
+## 📬 Let's connect
 
-**B.Tech — Electronics & Communication Engineering**
-Pondicherry Engineering College | 2018 – 2022 | CGPA: 7.2
-
----
-
-## 🏆 Achievements
-
-- HackerRank Java Skill Certification
-- Solved 75+ problems on LeetCode & HackerRank
-- Sports Minister — Puducherry Technological University
-- First Prize — Inter-College Table Tennis Tournament
-
----
-
-## 📬 Connect With Me
-
-💼 [LinkedIn](https://www.linkedin.com/in/vishvakumar-j)
-📧 vishvakumarj@gmail.com
-📍 Chennai, India
-
----
-
-⭐ *Currently building AI/ML projects in NLP and text classification. Open to entry-level AI/ML Engineering roles.*
+I'm open to Java full stack and backend roles. Email me at **vishvakumarj@gmail.com**.
